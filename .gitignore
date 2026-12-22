@@ -1,0 +1,39 @@
+
+# Pixi environment
+.pixi/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Jupyter notebooks
+.ipynb_checkpoints/
+
+# Generated simulation and fitting results
+results/
+results_*/
+
+# Machine learning model weights
+*.model
+*.pt
+*.pth
+*.ckpt
+
+# Test caches
+.pytest_cache/
+.coverage
+
+# Local configuration and secrets
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
