@@ -1,0 +1,28 @@
+[workspace]
+name = "mlip-lj-fit"
+version = "0.1.0"
+description = "MLIP-guided Lennard-Jones parameter fitting"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[tasks]
+fit = "python -u main.py"
+smoke-test = "python -u main.py --box-lengths 30 --n-configs 10 --epochs 10 --output results_smoke"
+
+[dependencies]
+smee = ">=0.17.0,<0.18"
+smirnoff-plugins = ">=0.0.4"
+ambertools = ">=23.3,<24"
+openff-forcefields = ">=2026.9.0,<2027"
+openff-toolkit = ">=0.19.0,<0.20"
+openff-interchange = ">=0.5.5,<0.6"
+openff-units = ">=0.4.0,<0.5"
+packmol = ">=21.2.1,<22"
+openmm-ml = ">=1.8,<2"
+descent = ">=0.6.0,<0.7"
+matplotlib = ">=3.10.9,<4"
+
+[pypi-dependencies]
+mace-torch = { version = ">=0.3.17,<0.4", extras = ["polar"] }
+scikit-learn = ">=1.9.1,<2"
+graph-longrange = ">=0.4.4,<0.5"
